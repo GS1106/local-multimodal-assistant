@@ -123,6 +123,17 @@ class CommandTests(unittest.TestCase):
         self.assertIn("data:image/", html)
         self.assertEqual(self.cli("search_image", "蓝色", "-k", 1, "--files-only"), [str(blue)])
 
+    def test_document_score_breaks_a_tie_between_matching_passages(self):
+        short = self.pdf("a.pdf", "Reward signal.", "Machine translation.")
+        focused = self.pdf("b.pdf", "Reward signal.", "Reward model.")
+        self.run_json("index_papers", self.library)
+        paper, incidental = self.run_json("search_paper", "reward")["results"]
+        self.assertEqual([paper["path"], incidental["path"]], [str(focused), str(short)])
+        self.assertEqual(paper["passage_score"], incidental["passage_score"])
+        self.assertGreater(paper["mean_score"], incidental["mean_score"])
+        self.assertAlmostEqual(paper["score"],
+                               0.6 * paper["passage_score"] + 0.4 * paper["mean_score"])
+
     def test_changed_deleted_and_cached_papers(self):
         first = self.pdf("one.pdf", "Vision.")
         second = self.pdf("two.pdf", "Reward.")
@@ -201,6 +212,8 @@ class CommandTests(unittest.TestCase):
         self.cli("search_image", "red", "-k", 0, code=2)
         self.cli("index_papers", self.library / "missing", code=2)
         source = self.pdf("safe.pdf", "Vision.")
+        self.cli("add_paper", source, "--topics", "CV,RL", "--html", "invalid.txt", code=2)
+        self.assertTrue(source.is_file())
         for topic in ("../outside", "NUL", "CV,,NLP"):
             with self.subTest(topic=topic):
                 self.cli("add_paper", source, "--topics", topic, code=2)

@@ -14,7 +14,7 @@ cd local-multimodal-assistant
 python -m venv .venv
 ```
 
-在 Windows PowerShell 中运行 `.venv\Scripts\Activate.ps1`，在 macOS 或 Linux 中运行 `source .venv/bin/activate`。若已使用独立的 Conda 环境，可跳过创建及激活 venv 的步骤。
+在 Windows PowerShell 中运行 `.\.venv\Scripts\Activate.ps1`，在 macOS 或 Linux 中运行 `source .venv/bin/activate`。若已使用独立的 Conda 环境，可跳过创建及激活 venv 的步骤。
 
 ```bash
 python -m pip install -r requirements.txt
@@ -82,6 +82,10 @@ python main.py index_papers "data/inbox"
 
 ![中文问题匹配英文论文，显示页码、文件和原文](docs/papers.png)
 
+本次导入 50 篇论文，共 1,672 页、5,687 个文本片段。在相同的 8 个问题上，按最高段落分排序时首位命中 4 次，加入全文平均分后首位命中 6 次。两种方法都在 7 个问题的前三位找到了目标。残差网络与 PPO 两题从第 2 位升至第 1 位，变分自编码器原论文从第 7 位升至第 5 位，仍未进入前三。
+
+可使用 `python evaluate_papers.py --output paper_metrics.csv` 比较两种排序。脚本预设 8 个中文问题和对应论文的 arXiv 编号。建库时请在 PDF 文件名中保留编号，例如 `11_1706.03762.pdf`，其余编号见 `evaluate_papers.py`。编号仅用于核对排名，检索模型只读取问题及论文内容。这组题也用于调试排序，结果仅用于功能验证。
+
 ### 以文搜图
 
 在 128 张图片中查询“一架飞机”，前五张均出现飞机。若要复核整体效果，索引解压后的 `coco128/images/train2017`，保留原始压缩包，再运行以下命令。
@@ -107,7 +111,7 @@ python evaluate_images.py "coco128.zip" --output metrics.csv
 | 环节 | 选型与方法 |
 | --- | --- |
 | PDF 提取 | PyMuPDF 保留物理页码，优先读取元数据标题，缺失时利用首页大字号文本。按页生成有重叠的文本片段。 |
-| 文献检索 | [multilingual-e5-small](https://huggingface.co/intfloat/multilingual-e5-small) 将查询和文本编码为 384 维单位向量。以余弦分为基础，加入英文术语匹配、首页加分和数字密集段落降权。各文件保留最高分段落，再从命中页选择支持句。 |
+| 文献检索 | [multilingual-e5-small](https://huggingface.co/intfloat/multilingual-e5-small) 将查询和文本编码为 384 维单位向量。以余弦分为基础，加入英文术语匹配、首页加分和数字密集段落降权。论文排序分为 60% 最高段落分与 40% 全文平均段落分之和，支持句取自最高分段落所在页。 |
 | 主题分类 | 取前两页的标题和摘要，与候选主题描述匹配。综合分为 0.93 × 语义余弦值 + 0.07 × 主题词覆盖分。 |
 | 图文检索 | [CLIP ViT-B/32 视觉编码器](https://huggingface.co/openai/clip-vit-base-patch32) 与[多语言文本编码器](https://huggingface.co/sentence-transformers/clip-ViT-B-32-multilingual-v1) 输出对齐的 512 维单位向量，按点积排序。 |
 | 持久化 | SQLite 存文件信息、片段及 float32 向量。NumPy 分批计算精确相似度，无需启动服务。 |

@@ -113,6 +113,7 @@ def search(query, kind, k, encoder, db):
         ORDER BY c.rowid
     """, (kind, storage.VERSIONS[kind]))
     best = {}
+    totals = {}
     while batch := rows.fetchmany(512):
         matrix = np.stack([np.frombuffer(r[-1], dtype="<f4") for r in batch])
         scores = matrix @ q
@@ -130,12 +131,21 @@ def search(query, kind, k, encoder, db):
                     score += .018 * len(hits) / len(terms)
                 if page == 1:
                     score += .005
+                count, total = totals.get(name, (0, 0.0))
+                totals[name] = count + 1, total + score
             if name in best and score <= best[name]["score"]:
                 continue
             item = {"path": name, "score": score, "cosine": float(cosine)}
             if kind == "paper":
                 item.update(title=title, page=page, snippet=body[:250])
             best[name] = item
+    # A single incidental mention in a long article should not outrank a paper
+    # discussing the query throughout. Keep the best page as the evidence.
+    for name, (count, total) in totals.items():
+        row = best[name]
+        row["passage_score"] = row["score"]
+        row["mean_score"] = total / count
+        row["score"] = .6 * row["passage_score"] + .4 * row["mean_score"]
     payload["results"] = sorted(best.values(), key=lambda x: (-x["score"], x["path"]))[:k]
     if kind == "paper":
         _excerpts(payload["results"], db, encoder, q, terms)
