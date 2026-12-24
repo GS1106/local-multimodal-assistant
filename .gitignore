@@ -18,3 +18,11 @@ data/
 models/
 output/
 .pytest_cache/
+!assignment1/report.pdf
+!assignment1/report.docx
+!assignment2/report.pdf
+!assignment2/report.docx
+!assignment1/results/noisy_labels.json
+!assignment1/results/summary.json
+!assignment2/results/*.json
+~$*

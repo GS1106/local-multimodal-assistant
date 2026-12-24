@@ -1,0 +1,19 @@
+{
+  "papers": 50,
+  "pages": 1672,
+  "chunks": 5687,
+  "images": 128,
+  "top1": 6,
+  "top3": 7,
+  "queries": 8,
+  "topics": {
+    "CV": 2,
+    "NLP": 1,
+    "RL": 2,
+    "Robotics": 1
+  },
+  "image_queries": 31,
+  "image_hits1": 14,
+  "image_hits5": 63,
+  "verified_examples": 24
+}

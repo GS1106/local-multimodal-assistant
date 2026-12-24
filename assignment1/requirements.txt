@@ -1,0 +1,6 @@
+torch==2.7.1
+torchvision==0.22.1
+transformers==4.53.3
+huggingface_hub==0.35.3
+pillow==11.3.0
+numpy==1.26.4

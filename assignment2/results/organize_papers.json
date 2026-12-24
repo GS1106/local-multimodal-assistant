@@ -1,0 +1,61 @@
+{
+  "command": "organize_papers",
+  "total": 6,
+  "dry_run": false,
+  "results": [
+    {
+      "source": "batch/01_1512.03385.pdf",
+      "path": "batch/CV/01_1512.03385.pdf",
+      "title": "Deep Residual Learning for Image Recognition",
+      "topic": "CV",
+      "score": 0.843283,
+      "cosine": 0.850304,
+      "status": "moved"
+    },
+    {
+      "source": "batch/11_1706.03762.pdf",
+      "path": "batch/NLP/11_1706.03762.pdf",
+      "title": "Attention Is All You Need",
+      "topic": "NLP",
+      "score": 0.787973,
+      "cosine": 0.828466,
+      "status": "moved"
+    },
+    {
+      "source": "batch/21_2103.00020.pdf",
+      "path": "batch/CV/21_2103.00020.pdf",
+      "title": "Learning Transferable Visual Models From Natural Language Supervision",
+      "topic": "CV",
+      "score": 0.805422,
+      "cosine": 0.847228,
+      "status": "moved"
+    },
+    {
+      "source": "batch/41_1312.5602.pdf",
+      "path": "batch/RL/41_1312.5602.pdf",
+      "title": "Playing Atari with Deep Reinforcement Learning",
+      "topic": "RL",
+      "score": 0.887194,
+      "cosine": 0.878703,
+      "status": "moved"
+    },
+    {
+      "source": "batch/42_1707.06347.pdf",
+      "path": "batch/RL/42_1707.06347.pdf",
+      "title": "Proximal Policy Optimization Algorithms",
+      "topic": "RL",
+      "score": 0.8979,
+      "cosine": 0.890216,
+      "status": "moved"
+    },
+    {
+      "source": "batch/46_2406.09246.pdf",
+      "path": "batch/Robotics/46_2406.09246.pdf",
+      "title": "OpenVLA: An Open-Source Vision-Language-Action Model",
+      "topic": "Robotics",
+      "score": 0.85982,
+      "cosine": 0.849269,
+      "status": "moved"
+    }
+  ]
+}

@@ -7,6 +7,7 @@ from io import StringIO
 import json
 from pathlib import Path
 import sqlite3
+import sys
 from tempfile import TemporaryDirectory
 import unittest
 from unittest.mock import patch
@@ -15,6 +16,8 @@ import numpy as np
 from PIL import Image
 import pymupdf
 
+# Import this assignment's CLI even when tests run from the combined repository root.
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import main
 
 

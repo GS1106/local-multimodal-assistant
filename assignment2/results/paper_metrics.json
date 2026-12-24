@@ -1,0 +1,298 @@
+[
+  {
+    "query": "Transformer 的核心架构是什么？",
+    "target": 11,
+    "rank": 1,
+    "results": [
+      {
+        "path": "papers/11_1706.03762.pdf",
+        "score": 0.822549319076538,
+        "cosine": 0.823837399482727,
+        "title": "Attention Is All You Need",
+        "page": 1,
+        "snippet": "We propose a new simple network architecture, the Transformer, based solely on attention mechanisms, dispensing with recurrence and convolutions entirely.",
+        "passage_score": 0.8468373994827271,
+        "mean_score": 0.7861171984672547
+      },
+      {
+        "path": "papers/02_2010.11929.pdf",
+        "score": 0.8162327357264928,
+        "cosine": 0.8073824644088745,
+        "title": "AN IMAGE IS WORTH 16X16 WORDS: TRANSFORMERS FOR IMAGE RECOGNITION AT SCALE",
+        "page": 1,
+        "snippet": "Inspired by the Transformer scaling successes in NLP, we experiment with applying a standard Transformer directly to images, with the fewest possible modifications.",
+        "passage_score": 0.8303824644088745,
+        "mean_score": 0.7950081427029202
+      },
+      {
+        "path": "papers/04_2005.12872.pdf",
+        "score": 0.811642372689731,
+        "cosine": 0.8054169416427612,
+        "title": "End-to-End Object Detection with Transformers",
+        "page": 26,
+        "snippet": "For clarity it uses learnt positional encodings in the encoder instead of fixed, and positional encodings are added to the input only instead of at each transformer layer.",
+        "passage_score": 0.8234169416427612,
+        "mean_score": 0.7939805192601856
+      }
+    ]
+  },
+  {
+    "query": "卷积网络如何通过残差连接训练更深的网络？",
+    "target": 1,
+    "rank": 1,
+    "results": [
+      {
+        "path": "papers/01_1512.03385.pdf",
+        "score": 0.843695403619246,
+        "cosine": 0.8550152778625488,
+        "title": "Deep Residual Learning for Image Recognition",
+        "page": 2,
+        "snippet": "We show that: 1) Our extremely deep residual nets are easy to optimize, but the counterpart “plain” nets (that simply stack layers) exhibit higher training error when the depth increases; 2) Our deep residual nets can easily enjoy accuracy gains from greatly increased depth, producing results substa…",
+        "passage_score": 0.8550152778625488,
+        "mean_score": 0.8267155922542918
+      },
+      {
+        "path": "papers/20_2606.19348.pdf",
+        "score": 0.8381813676016671,
+        "cosine": 0.8548904061317444,
+        "title": "DeepSeek-V4: Towards Highly Efficient Million-Token Context Intelligence",
+        "page": 55,
+        "snippet": "Retrieval Augmented Search for DeepSeek-V4-Pro.",
+        "passage_score": 0.8548904061317444,
+        "mean_score": 0.8131178098065511
+      },
+      {
+        "path": "papers/05_1703.06870.pdf",
+        "score": 0.8359775190744243,
+        "cosine": 0.8496273159980774,
+        "title": "Mask R-CNN",
+        "page": 12,
+        "snippet": "Aggregated residual transformations for deep neural networks.",
+        "passage_score": 0.8496273159980774,
+        "mean_score": 0.8155028236889448
+      }
+    ]
+  },
+  {
+    "query": "BERT 如何进行双向语言模型预训练？",
+    "target": 12,
+    "rank": 1,
+    "results": [
+      {
+        "path": "papers/12_1810.04805.pdf",
+        "score": 0.8967008061562817,
+        "cosine": 0.8831995129585266,
+        "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+        "page": 1,
+        "snippet": "We introduce a new language representation model called BERT, which stands for Bidirectional Encoder Representations from Transformers.",
+        "passage_score": 0.9061995129585266,
+        "mean_score": 0.8824527459529143
+      },
+      {
+        "path": "papers/14_1908.10084.pdf",
+        "score": 0.8746241144845652,
+        "cosine": 0.8679633140563965,
+        "title": "Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks",
+        "page": 11,
+        "snippet": "BERTScore: Evaluating Text Generation with BERT.",
+        "passage_score": 0.8859633140563965,
+        "mean_score": 0.8576153151268185
+      },
+      {
+        "path": "papers/23_2301.12597.pdf",
+        "score": 0.871533918875091,
+        "cosine": 0.8768622875213623,
+        "title": "BLIP-2: Bootstrapping Language-Image Pre-training with Frozen Image Encoders and Large Language Models",
+        "page": 9,
+        "snippet": "BERT: pre-training of deep bidirectional transformers for language understanding.",
+        "passage_score": 0.8948622875213623,
+        "mean_score": 0.836541365905684
+      }
+    ]
+  },
+  {
+    "query": "怎样让智能体用深度强化学习玩 Atari 游戏？",
+    "target": 41,
+    "rank": 1,
+    "results": [
+      {
+        "path": "papers/41_1312.5602.pdf",
+        "score": 0.8717473159101276,
+        "cosine": 0.8571540117263794,
+        "title": "Playing Atari with Deep Reinforcement Learning",
+        "page": 1,
+        "snippet": "We apply our method to seven Atari 2600 games from the Arcade Learning Environment, with no adjustment of the architecture or learning algorithm.",
+        "passage_score": 0.8801540117263794,
+        "mean_score": 0.8591372721857499
+      },
+      {
+        "path": "papers/44_1803.10122.pdf",
+        "score": 0.8421781783220245,
+        "cosine": 0.850348711013794,
+        "title": "World Models",
+        "page": 19,
+        "snippet": "Actionconditional video prediction using deep networks in atari games.",
+        "passage_score": 0.868348711013794,
+        "mean_score": 0.8029223792843703
+      },
+      {
+        "path": "papers/18_2501.12948.pdf",
+        "score": 0.835936569907801,
+        "cosine": 0.8592292070388794,
+        "title": "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning",
+        "page": 75,
+        "snippet": "伴的问题来加以讨论,那无论如何还为时过早。",
+        "passage_score": 0.8592292070388794,
+        "mean_score": 0.8009976142111832
+      }
+    ]
+  },
+  {
+    "query": "PPO 如何限制策略更新幅度？",
+    "target": 42,
+    "rank": 1,
+    "results": [
+      {
+        "path": "papers/42_1707.06347.pdf",
+        "score": 0.8397307660992941,
+        "cosine": 0.8349153399467468,
+        "title": "Proximal Policy Optimization Algorithms",
+        "page": 1,
+        "snippet": "Our experiments test PPO on a collection of benchmark tasks, including simulated robotic locomotion and Atari game playing, and we show that PPO outperforms other online policy gradient methods, and overall strikes a favorable balance between sample complexity, simplicity, and wall-time.",
+        "passage_score": 0.8579153399467468,
+        "mean_score": 0.8124539053281148
+      },
+      {
+        "path": "papers/18_2501.12948.pdf",
+        "score": 0.8277565858856449,
+        "cosine": 0.8424527645111084,
+        "title": "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning",
+        "page": 16,
+        "snippet": "maximize cumulative rewards, PPO’s approach penalizes the cumulative KL divergence, which may implicitly penalize the length of the response and thereby prevent the model’s response length from increasing.",
+        "passage_score": 0.8604527645111084,
+        "mean_score": 0.7787123179474498
+      },
+      {
+        "path": "papers/43_1801.01290.pdf",
+        "score": 0.8272460597295028,
+        "cosine": 0.827765166759491,
+        "title": "Soft Actor-Critic: Off-Policy Maximum Entropy Deep Reinforcement Learning with a Stochastic Actor",
+        "page": 6,
+        "snippet": "We compare our method to deep deterministic policy gradient (DDPG) (Lillicrap et al., 2015), an algorithm that is regarded as one of the more efficient off-policy deep RL methods (Duan et al., 2016); proximal policy optimization (PPO) (Schulman et al., 2017b), a stable and effective on-policy policy…",
+        "passage_score": 0.845765166759491,
+        "mean_score": 0.7994673991845205
+      }
+    ]
+  },
+  {
+    "query": "用自然语言监督进行图像分类的 CLIP 模型",
+    "target": 21,
+    "rank": 2,
+    "results": [
+      {
+        "path": "papers/29_2502.14786.pdf",
+        "score": 0.8767840856213723,
+        "cosine": 0.8753995895385742,
+        "title": "SigLIP 2: Multilingual Vision-Language Encoders with Improved Semantic Understanding, Localization, and Dense Features",
+        "page": 1,
+        "snippet": "Developing on the success of CLIP, several improvements have been proposed such as recaptioning images [38], adding image-only selfsupervised losses [38, 45], and training with a small decoder for auxiliary tasks such as captioning and localization [32, 62, 67].",
+        "passage_score": 0.8983995895385742,
+        "mean_score": 0.8443608297455695
+      },
+      {
+        "path": "papers/21_2103.00020.pdf",
+        "score": 0.8737089712650404,
+        "cosine": 0.8727797269821167,
+        "title": "Learning Transferable Visual Models From Natural Language Supervision",
+        "page": 38,
+        "snippet": "For many datasets, CLIP performs significantly better than other models, demonstrating the advantage of natural language supervision over traditional pre-training approaches based on image classification.",
+        "passage_score": 0.8907797269821167,
+        "mean_score": 0.8481028376894262
+      },
+      {
+        "path": "papers/23_2301.12597.pdf",
+        "score": 0.8691148969922746,
+        "cosine": 0.8757684230804443,
+        "title": "BLIP-2: Bootstrapping Language-Image Pre-training with Frozen Image Encoders and Large Language Models",
+        "page": 9,
+        "snippet": "Enabling multimodal generation on CLIP via visionlanguage knowledge distillation.",
+        "passage_score": 0.8937684230804444,
+        "mean_score": 0.8321346078600201
+      }
+    ]
+  },
+  {
+    "query": "OpenVLA 如何实现机器人操作？",
+    "target": 46,
+    "rank": 1,
+    "results": [
+      {
+        "path": "papers/46_2406.09246.pdf",
+        "score": 0.8870732500914373,
+        "cosine": 0.8809276819229126,
+        "title": "OpenVLA: An Open-Source Vision-Language-Action Model",
+        "page": 1,
+        "snippet": "Addressing these challenges, we introduce OpenVLA, a 7B-parameter open-source VLA trained on a diverse collection of 970k real-world robot demonstrations.",
+        "passage_score": 0.9039276819229126,
+        "mean_score": 0.8617916023442245
+      },
+      {
+        "path": "papers/50_2605.30280.pdf",
+        "score": 0.855229557925633,
+        "cosine": 0.8686507940292358,
+        "title": "Qwen-VLA: Unifying Vision-Language-Action Modeling across Tasks, Environments, and Robot Embodiments",
+        "page": 33,
+        "snippet": "ABot-M0: Vla foundation model for robotic manipulation with action manifold learning.",
+        "passage_score": 0.8686507940292358,
+        "mean_score": 0.8350977037702288
+      },
+      {
+        "path": "papers/47_2410.24164.pdf",
+        "score": 0.852715068087467,
+        "cosine": 0.8554372787475586,
+        "title": "π0: A Vision-Language-Action Flow Model for General Robot Control",
+        "page": 7,
+        "snippet": "OpenVLA [24], a 7B parameter VLA model that was originally trained on the OXE dataset [10].",
+        "passage_score": 0.8734372787475586,
+        "mean_score": 0.8216317520973295
+      }
+    ]
+  },
+  {
+    "query": "变分自编码器与重参数化技巧",
+    "target": 31,
+    "rank": null,
+    "results": [
+      {
+        "path": "papers/18_2501.12948.pdf",
+        "score": 0.8230985836595055,
+        "cosine": 0.850135087966919,
+        "title": "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning",
+        "page": 75,
+        "snippet": "伴的问题来加以讨论,那无论如何还为时过早。",
+        "passage_score": 0.850135087966919,
+        "mean_score": 0.7825438271983851
+      },
+      {
+        "path": "papers/48_2506.09985.pdf",
+        "score": 0.820808579624721,
+        "cosine": 0.8347886800765991,
+        "title": "V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning",
+        "page": 28,
+        "snippet": "https://github.com/EvolvingLMMs-Lab/lmms-eval.",
+        "passage_score": 0.8347886800765991,
+        "mean_score": 0.7998384289469037
+      },
+      {
+        "path": "papers/20_2606.19348.pdf",
+        "score": 0.819720381616236,
+        "cosine": 0.8352197408676147,
+        "title": "DeepSeek-V4: Towards Highly Efficient Million-Token Context Intelligence",
+        "page": 55,
+        "snippet": "Retrieval Augmented Search for DeepSeek-V4-Pro.",
+        "passage_score": 0.8352197408676147,
+        "mean_score": 0.796471342739168
+      }
+    ]
+  }
+]

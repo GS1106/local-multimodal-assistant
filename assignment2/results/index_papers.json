@@ -1,0 +1,356 @@
+{
+  "command": "index_papers",
+  "results": [
+    {
+      "path": "papers/01_1512.03385.pdf",
+      "status": "indexed",
+      "pages": 12,
+      "title": "Deep Residual Learning for Image Recognition",
+      "chunks": 55
+    },
+    {
+      "path": "papers/02_2010.11929.pdf",
+      "status": "indexed",
+      "pages": 22,
+      "title": "AN IMAGE IS WORTH 16X16 WORDS: TRANSFORMERS FOR IMAGE RECOGNITION AT SCALE",
+      "chunks": 70
+    },
+    {
+      "path": "papers/03_1506.02640.pdf",
+      "status": "indexed",
+      "pages": 10,
+      "title": "You Only Look Once: Unified, Real-Time Object Detection",
+      "chunks": 40
+    },
+    {
+      "path": "papers/04_2005.12872.pdf",
+      "status": "indexed",
+      "pages": 26,
+      "title": "End-to-End Object Detection with Transformers",
+      "chunks": 69
+    },
+    {
+      "path": "papers/05_1703.06870.pdf",
+      "status": "indexed",
+      "pages": 12,
+      "title": "Mask R-CNN",
+      "chunks": 61
+    },
+    {
+      "path": "papers/06_2111.06377.pdf",
+      "status": "indexed",
+      "pages": 14,
+      "title": "Masked Autoencoders Are Scalable Vision Learners",
+      "chunks": 61
+    },
+    {
+      "path": "papers/07_2304.07193.pdf",
+      "status": "indexed",
+      "pages": 32,
+      "title": "DINOv2: Learning Robust Visual Features without Supervision",
+      "chunks": 108
+    },
+    {
+      "path": "papers/08_2508.10104.pdf",
+      "status": "indexed",
+      "pages": 67,
+      "title": "DINOv3",
+      "chunks": 227
+    },
+    {
+      "path": "papers/09_2304.02643.pdf",
+      "status": "indexed",
+      "pages": 30,
+      "title": "Segment Anything",
+      "chunks": 162
+    },
+    {
+      "path": "papers/10_2511.16719.pdf",
+      "status": "indexed",
+      "pages": 78,
+      "title": "SAM 3: Segment Anything with Concepts",
+      "chunks": 280
+    },
+    {
+      "path": "papers/11_1706.03762.pdf",
+      "status": "indexed",
+      "pages": 15,
+      "title": "Attention Is All You Need",
+      "chunks": 39
+    },
+    {
+      "path": "papers/12_1810.04805.pdf",
+      "status": "indexed",
+      "pages": 16,
+      "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+      "chunks": 62
+    },
+    {
+      "path": "papers/13_2005.14165.pdf",
+      "status": "indexed",
+      "pages": 75,
+      "title": "Language Models are Few-Shot Learners",
+      "chunks": 245
+    },
+    {
+      "path": "papers/14_1908.10084.pdf",
+      "status": "indexed",
+      "pages": 11,
+      "title": "Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks",
+      "chunks": 43
+    },
+    {
+      "path": "papers/15_2004.04906.pdf",
+      "status": "indexed",
+      "pages": 13,
+      "title": "Dense Passage Retrieval for Open-Domain Question Answering",
+      "chunks": 55
+    },
+    {
+      "path": "papers/16_2005.11401.pdf",
+      "status": "indexed",
+      "pages": 19,
+      "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+      "chunks": 68
+    },
+    {
+      "path": "papers/17_2407.21783.pdf",
+      "status": "indexed",
+      "pages": 92,
+      "title": "The Llama 3 Herd of Models",
+      "chunks": 352
+    },
+    {
+      "path": "papers/18_2501.12948.pdf",
+      "status": "indexed",
+      "pages": 86,
+      "title": "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning",
+      "chunks": 246
+    },
+    {
+      "path": "papers/19_2505.09388.pdf",
+      "status": "indexed",
+      "pages": 35,
+      "title": "Qwen3 Technical Report",
+      "chunks": 117
+    },
+    {
+      "path": "papers/20_2606.19348.pdf",
+      "status": "indexed",
+      "pages": 58,
+      "title": "DeepSeek-V4: Towards Highly Efficient Million-Token Context Intelligence",
+      "chunks": 182
+    },
+    {
+      "path": "papers/21_2103.00020.pdf",
+      "status": "indexed",
+      "pages": 48,
+      "title": "Learning Transferable Visual Models From Natural Language Supervision",
+      "chunks": 218
+    },
+    {
+      "path": "papers/22_2201.12086.pdf",
+      "status": "indexed",
+      "pages": 12,
+      "title": "BLIP: Bootstrapping Language-Image Pre-training for Unified Vision-Language Understanding and Generation",
+      "chunks": 50
+    },
+    {
+      "path": "papers/23_2301.12597.pdf",
+      "status": "indexed",
+      "pages": 13,
+      "title": "BLIP-2: Bootstrapping Language-Image Pre-training with Frozen Image Encoders and Large Language Models",
+      "chunks": 49
+    },
+    {
+      "path": "papers/24_2204.14198.pdf",
+      "status": "indexed",
+      "pages": 54,
+      "title": "Flamingo: a Visual Language Model for Few-Shot Learning",
+      "chunks": 183
+    },
+    {
+      "path": "papers/25_2304.08485.pdf",
+      "status": "indexed",
+      "pages": 25,
+      "title": "Visual Instruction Tuning",
+      "chunks": 88
+    },
+    {
+      "path": "papers/26_2303.15343.pdf",
+      "status": "indexed",
+      "pages": 17,
+      "title": "Sigmoid Loss for Language Image Pre-Training",
+      "chunks": 65
+    },
+    {
+      "path": "papers/27_2311.06242.pdf",
+      "status": "indexed",
+      "pages": 35,
+      "title": "Florence-2: Advancing a Unified Representation for a Variety of Vision Tasks",
+      "chunks": 120
+    },
+    {
+      "path": "papers/28_2303.08774.pdf",
+      "status": "indexed",
+      "pages": 100,
+      "title": "GPT-4 Technical Report",
+      "chunks": 295
+    },
+    {
+      "path": "papers/29_2502.14786.pdf",
+      "status": "indexed",
+      "pages": 20,
+      "title": "SigLIP 2: Multilingual Vision-Language Encoders with Improved Semantic Understanding, Localization, and Dense Features",
+      "chunks": 62
+    },
+    {
+      "path": "papers/30_2511.21631.pdf",
+      "status": "indexed",
+      "pages": 42,
+      "title": "Qwen3-VL Technical Report",
+      "chunks": 152
+    },
+    {
+      "path": "papers/31_1312.6114.pdf",
+      "status": "indexed",
+      "pages": 14,
+      "title": "Auto-Encoding Variational Bayes",
+      "chunks": 43
+    },
+    {
+      "path": "papers/32_1406.2661.pdf",
+      "status": "indexed",
+      "pages": 9,
+      "title": "Generative Adversarial Nets",
+      "chunks": 28
+    },
+    {
+      "path": "papers/33_2006.11239.pdf",
+      "status": "indexed",
+      "pages": 25,
+      "title": "Denoising Diffusion Probabilistic Models",
+      "chunks": 62
+    },
+    {
+      "path": "papers/34_2010.02502.pdf",
+      "status": "indexed",
+      "pages": 22,
+      "title": "DENOISING DIFFUSION IMPLICIT MODELS",
+      "chunks": 62
+    },
+    {
+      "path": "papers/35_2112.10752.pdf",
+      "status": "indexed",
+      "pages": 45,
+      "title": "High-Resolution Image Synthesis with Latent Diffusion Models",
+      "chunks": 116
+    },
+    {
+      "path": "papers/36_2212.09748.pdf",
+      "status": "indexed",
+      "pages": 25,
+      "title": "Scalable Diffusion Models with Transformers",
+      "chunks": 63
+    },
+    {
+      "path": "papers/37_2210.02747.pdf",
+      "status": "indexed",
+      "pages": 28,
+      "title": "FLOW MATCHING FOR GENERATIVE MODELING",
+      "chunks": 69
+    },
+    {
+      "path": "papers/38_2209.03003.pdf",
+      "status": "indexed",
+      "pages": 41,
+      "title": "Flow Straight and Fast: Learning to Generate and Transfer Data with Rectified Flow",
+      "chunks": 112
+    },
+    {
+      "path": "papers/39_2503.20314.pdf",
+      "status": "indexed",
+      "pages": 60,
+      "title": "WA N: OPEN AND ADVANCED LARGE-SCALE VIDEO GENERATIVE MODELS",
+      "chunks": 182
+    },
+    {
+      "path": "papers/40_2607.19064.pdf",
+      "status": "indexed",
+      "pages": 59,
+      "title": "Mage-Flow: An Efficient Native-Resolution Foundation Model for Image Generation and Editing",
+      "chunks": 179
+    },
+    {
+      "path": "papers/41_1312.5602.pdf",
+      "status": "indexed",
+      "pages": 9,
+      "title": "Playing Atari with Deep Reinforcement Learning",
+      "chunks": 36
+    },
+    {
+      "path": "papers/42_1707.06347.pdf",
+      "status": "indexed",
+      "pages": 12,
+      "title": "Proximal Policy Optimization Algorithms",
+      "chunks": 30
+    },
+    {
+      "path": "papers/43_1801.01290.pdf",
+      "status": "indexed",
+      "pages": 14,
+      "title": "Soft Actor-Critic: Off-Policy Maximum Entropy Deep Reinforcement Learning with a Stochastic Actor",
+      "chunks": 52
+    },
+    {
+      "path": "papers/44_1803.10122.pdf",
+      "status": "indexed",
+      "pages": 21,
+      "title": "World Models",
+      "chunks": 82
+    },
+    {
+      "path": "papers/45_2307.15818.pdf",
+      "status": "indexed",
+      "pages": 26,
+      "title": "RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control",
+      "chunks": 84
+    },
+    {
+      "path": "papers/46_2406.09246.pdf",
+      "status": "indexed",
+      "pages": 37,
+      "title": "OpenVLA: An Open-Source Vision-Language-Action Model",
+      "chunks": 132
+    },
+    {
+      "path": "papers/47_2410.24164.pdf",
+      "status": "indexed",
+      "pages": 17,
+      "title": "π0: A Vision-Language-Action Flow Model for General Robot Control",
+      "chunks": 86
+    },
+    {
+      "path": "papers/48_2506.09985.pdf",
+      "status": "indexed",
+      "pages": 48,
+      "title": "V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning",
+      "chunks": 175
+    },
+    {
+      "path": "papers/49_2603.14482.pdf",
+      "status": "indexed",
+      "pages": 37,
+      "title": "V-JEPA 2.1: Unlocking Dense Features in Video Self-Supervised Learning",
+      "chunks": 130
+    },
+    {
+      "path": "papers/50_2605.30280.pdf",
+      "status": "indexed",
+      "pages": 34,
+      "title": "Qwen-VLA: Unifying Vision-Language-Action Modeling across Tasks, Environments, and Robot Embodiments",
+      "chunks": 140
+    }
+  ],
+  "total": 50
+}

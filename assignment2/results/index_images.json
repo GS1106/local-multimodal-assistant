@@ -1,0 +1,518 @@
+{
+  "command": "index_images",
+  "results": [
+    {
+      "path": "images/000000000009.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000025.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000030.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000034.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000036.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000042.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000049.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000061.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000064.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000071.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000072.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000073.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000074.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000077.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000078.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000081.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000086.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000089.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000092.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000094.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000109.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000110.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000113.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000127.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000133.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000136.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000138.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000142.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000143.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000144.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000149.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000151.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000154.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000164.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000165.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000192.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000194.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000196.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000201.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000208.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000241.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000247.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000250.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000257.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000260.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000263.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000283.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000294.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000307.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000308.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000309.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000312.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000315.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000321.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000322.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000326.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000328.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000332.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000338.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000349.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000357.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000359.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000360.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000368.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000370.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000382.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000384.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000387.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000389.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000394.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000395.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000397.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000400.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000404.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000415.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000419.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000428.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000431.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000436.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000438.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000443.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000446.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000450.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000459.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000471.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000472.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000474.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000486.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000488.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000490.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000491.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000502.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000508.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000510.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000514.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000520.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000529.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000531.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000532.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000536.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000540.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000542.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000544.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000560.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000562.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000564.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000569.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000572.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000575.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000581.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000584.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000589.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000590.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000595.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000597.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000599.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000605.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000612.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000620.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000623.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000625.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000626.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000629.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000634.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000636.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000641.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000643.jpg",
+      "status": "indexed"
+    },
+    {
+      "path": "images/000000000650.jpg",
+      "status": "indexed"
+    }
+  ],
+  "total": 128
+}

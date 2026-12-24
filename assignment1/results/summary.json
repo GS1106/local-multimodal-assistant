@@ -1,0 +1,16 @@
+{
+  "images": 441,
+  "classes": 97,
+  "clip_disagrees_with_original": 56,
+  "corrections": 50,
+  "distinct_corrected_classes": 44,
+  "min_gap_selected": 0.12863474,
+  "max_gap_unselected": 0.01531836,
+  "cross_check_only": {
+    "groups": 97,
+    "unique_modes": 97,
+    "distinct_modal_labels": 97,
+    "agreements": 441,
+    "disagreements": []
+  }
+}

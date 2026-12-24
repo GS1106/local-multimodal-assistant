@@ -1,0 +1,5 @@
+﻿method,top1_disagrees,in_submission,same_correction,original_rank_min,original_rank_median,original_rank_mean,original_rank_max,gap_50,gap_51,separation
+center_1,58,50,50,37,87.0,85.4,97,0.1290233,0.02014102,0.10888228
+center_8,57,50,50,34,87.5,85.4,97,0.13234675,0.01794517,0.11440158
+both_1,55,50,50,37,86.0,85.4,97,0.12542333,0.0174821,0.10794123
+both_8,56,50,50,34,86.5,85.18,97,0.12863474,0.01531836,0.11331638

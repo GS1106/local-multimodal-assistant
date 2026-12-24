@@ -1,0 +1,16 @@
+{
+  "command": "add_paper",
+  "total": 1,
+  "dry_run": false,
+  "results": [
+    {
+      "source": "single/12_1810.04805.pdf",
+      "path": "single/NLP/12_1810.04805.pdf",
+      "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+      "topic": "NLP",
+      "score": 0.821558,
+      "cosine": 0.826944,
+      "status": "moved"
+    }
+  ]
+}

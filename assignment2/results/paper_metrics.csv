@@ -1,0 +1,9 @@
+﻿查询,目标编号,目标排名,首位论文,首位命中页,首位排序分,第2位文件,第3位文件
+Transformer 的核心架构是什么？,11,1,Attention Is All You Need,1,0.8225,02_2010.11929.pdf,04_2005.12872.pdf
+卷积网络如何通过残差连接训练更深的网络？,1,1,Deep Residual Learning for Image Recognition,2,0.8437,20_2606.19348.pdf,05_1703.06870.pdf
+BERT 如何进行双向语言模型预训练？,12,1,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,1,0.8967,14_1908.10084.pdf,23_2301.12597.pdf
+怎样让智能体用深度强化学习玩 Atari 游戏？,41,1,Playing Atari with Deep Reinforcement Learning,1,0.8717,44_1803.10122.pdf,18_2501.12948.pdf
+PPO 如何限制策略更新幅度？,42,1,Proximal Policy Optimization Algorithms,1,0.8397,18_2501.12948.pdf,43_1801.01290.pdf
+用自然语言监督进行图像分类的 CLIP 模型,21,2,"SigLIP 2: Multilingual Vision-Language Encoders with Improved Semantic Understanding, Localization, and Dense Features",1,0.8768,21_2103.00020.pdf,23_2301.12597.pdf
+OpenVLA 如何实现机器人操作？,46,1,OpenVLA: An Open-Source Vision-Language-Action Model,1,0.8871,50_2605.30280.pdf,47_2410.24164.pdf
+变分自编码器与重参数化技巧,31,前三未命中,DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning,75,0.8231,48_2506.09985.pdf,20_2606.19348.pdf

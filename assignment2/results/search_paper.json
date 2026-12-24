@@ -1,0 +1,37 @@
+{
+  "command": "search_paper",
+  "query": "Transformer 的核心架构是什么？",
+  "total": 50,
+  "results": [
+    {
+      "path": "papers/11_1706.03762.pdf",
+      "score": 0.822549319076538,
+      "cosine": 0.823837399482727,
+      "title": "Attention Is All You Need",
+      "page": 1,
+      "snippet": "We propose a new simple network architecture, the Transformer, based solely on attention mechanisms, dispensing with recurrence and convolutions entirely.",
+      "passage_score": 0.8468373994827271,
+      "mean_score": 0.7861171984672547
+    },
+    {
+      "path": "papers/02_2010.11929.pdf",
+      "score": 0.8162327357264928,
+      "cosine": 0.8073824644088745,
+      "title": "AN IMAGE IS WORTH 16X16 WORDS: TRANSFORMERS FOR IMAGE RECOGNITION AT SCALE",
+      "page": 1,
+      "snippet": "Inspired by the Transformer scaling successes in NLP, we experiment with applying a standard Transformer directly to images, with the fewest possible modifications.",
+      "passage_score": 0.8303824644088745,
+      "mean_score": 0.7950081427029202
+    },
+    {
+      "path": "papers/04_2005.12872.pdf",
+      "score": 0.811642372689731,
+      "cosine": 0.8054169416427612,
+      "title": "End-to-End Object Detection with Transformers",
+      "page": 26,
+      "snippet": "For clarity it uses learnt positional encodings in the encoder instead of fixed, and positional encodings are added to the input only instead of at each transformer layer.",
+      "passage_score": 0.8234169416427612,
+      "mean_score": 0.7939805192601856
+    }
+  ]
+}

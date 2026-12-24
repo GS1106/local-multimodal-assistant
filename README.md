@@ -1,12 +1,36 @@
-# 本地 AI 智能文献与图像管理助手
+# 多模态机器学习课程作业
 
-在本机用中文或英文搜索 PDF 和图片。输入“Transformer 的核心架构是什么？”，程序会列出论文路径、命中页码和原文。输入“一架飞机”，程序会从图片库返回最相关的照片。为一批 PDF 指定候选主题后，还可以先预览，再按主题归档。
+本仓库收录两次作业的源代码、实验报告和实测结果。**报告和结果可直接在线查看，复核作业一清单与运行作业二测试均无需下载模型。**
 
-所有功能共用根目录的 `main.py`。模型首次使用时下载，此后的推理、SQLite 索引和 HTML 预览都能离线运行，无需 API Key。程序不上传资料。仓库包含代码、测试与演示截图，使用者自备 PDF 和图片。
+| 作业 | 实验报告 | 主要结果 | 代码与复现 |
+| --- | --- | --- | --- |
+| 一　基于 CLIP 的噪声标签检测 | [PDF 预览](assignment1/report.pdf) / [Word 下载](assignment1/report.docx) | [50 条修正标签 JSON](assignment1/results/noisy_labels.json) / [CSV](assignment1/results/noisy_labels.csv) | [作业一目录](assignment1/) |
+| 二　本地 AI 智能文献与图像管理助手 | [PDF 预览](assignment2/report.pdf) / [Word 下载](assignment2/report.docx) | [检索与归档结果](assignment2/results/) / [运行截图](assignment2/docs/) | [作业二目录](assignment2/) |
 
-## 安装与快速验证
+## 作业一　从 441 张图片中定位 50 张错标图片
 
-推荐 Python 3.10 或 3.11、8 GB 以上内存。CPU 可运行，检测到 CUDA 时默认使用显卡。留出至少 3 GB 空间存放模型，另需为 Python 依赖和索引预留空间。
+使用 CLIP ViT-B/32 将图像与 97 个候选类别投影到同一空间。将最高相似度减去原标签相似度，按差值降序排列。模型首选与原标注不同的图片有 56 张。根据题目给定的错标数量，复核并修正其中 50 张，共涉及 44 个目标类别。
+
+| 排名 | 最高相似度与原标注的差值 | 处理 |
+| --- | ---: | --- |
+| 第 50 名 | 0.128635 | 采用模型首选类别 |
+| 第 51 名 | 0.015318 | 保留原标注 |
+
+[四组对照实验](assignment1/ablation/ablation_summary.csv)改变了图像视图和提示模板数量，均得到相同的 50 个文件名和修正类别。该结果反映名单的稳定性，不能代替独立真值评估。完整英文标签见 [JSON 清单](assignment1/results/noisy_labels.json)，全部预测见 [441 张图片评分表](assignment1/results/all_scores.csv)。
+
+## 作业二　用中文检索论文、归档 PDF 和查找图片
+
+- **文献检索**使用 multilingual-e5-small 对文献片段与问题编码。在 50 篇论文、1,672 页正文中查询 8 个调试样例，结合最高段落分与全文平均分后，首位命中从 4/8 提升到 6/8，前三位命中 7/8。[排序对比](assignment2/results/ranking_comparison.csv)
+- **主题归档**支持单篇处理、批量预览和实际移动。6 份测试副本的目标路径与预览一致。跨主题论文建议先复核分类，例如 CLIP 在本次测试中归入了 CV。[批量归档记录](assignment2/results/organize_papers.json)
+- **以文搜图**使用 CLIP 视觉编码器和多语言文本编码器，在 SQLite 存储向量。128 张图片中有 126 张能匹配同名标注，31 个中文类别的平均前五精确率为 40.6%。[逐类结果](assignment2/results/image_metrics.csv)
+
+查询“Transformer 的核心架构是什么？”时，系统定位到《Attention Is All You Need》第 1 页，并显示支持原句。更多图像检索与分类截图见[作业二运行演示](assignment2/README.md#运行演示)。
+
+![检索问句、命中论文、页码和原文](assignment2/docs/papers.png)
+
+## 运行与复核
+
+推荐 Python 3.10。下列命令均从仓库根目录执行。仓库保留两次作业的独立依赖文件，也可用根目录的 `requirements.txt` 安装全部依赖。
 
 ```bash
 git clone https://github.com/GS1106/local-multimodal-assistant.git
@@ -14,106 +38,40 @@ cd local-multimodal-assistant
 python -m venv .venv
 ```
 
-在 Windows PowerShell 中运行 `.\.venv\Scripts\Activate.ps1`，在 macOS 或 Linux 中运行 `source .venv/bin/activate`。若已使用独立的 Conda 环境，可跳过创建及激活 venv 的步骤。
+在 Windows PowerShell 中运行 `.\.venv\Scripts\Activate.ps1`，在 macOS 或 Linux 中运行 `source .venv/bin/activate`。也可直接使用已有的独立 Python 环境。
+
+### 复核清单与测试接口
 
 ```bash
+# 作业一只需 Python 标准库，使用已有预测重新导出 50 条记录
+python assignment1/finalize.py
+
+# 安装依赖后，检查作业二的命令及 8 项离线测试
 python -m pip install -r requirements.txt
 python main.py --help
-python -m unittest discover -s tests -v
+python -m unittest discover -s assignment2/tests -v
 ```
 
-自动化测试会在临时目录生成 PDF 和图片，并注入固定向量来测试六个命令、缓存、路径更新和异常处理。无需下载模型。下面的指令使用真实模型。若需 GPU 加速，可先安装与硬件匹配的 PyTorch 2.6 或更新的 2.x 版本。
+### 从原始数据运行
 
-## 六个评测命令
+**作业一**将课程提供的 `experiment_1_infos.json` 和 `Experiment1_Image.zip` 放在 `assignment1/data/` 中，保留原始压缩包。重新推理会更新预测文件。参数、对照实验和 HTML 报告生成方法见[作业一说明](assignment1/README.md)。
 
-先把 PDF 放入 `data/papers`，把图片放入 `data/images`。目录名可以替换为任意本地路径，带空格的路径需加引号。分类示例使用 `data/inbox` 下的**副本**。
+```bash
+python assignment1/detect.py
+python assignment1/finalize.py
+```
 
-| 命令 | 功能 | 输出 |
-| --- | --- | --- |
-| `index_papers` | 递归读取 PDF，按页切分文本 | 文件名、标题、页数及索引状态 |
-| `index_images` | 递归读取 JPG、PNG、WebP、BMP、GIF、TIFF 等 | 图片路径及索引状态 |
-| `search_paper` | 以问题匹配论文，按文件去重 | 路径、标题、页码、原文及排序分 |
-| `search_image` | 以文本匹配本地图片 | 文件路径与图文余弦相似度 |
-| `add_paper` | 将一篇论文移入主题子目录 | 原路径、目标路径、主题与得分 |
-| `organize_papers` | 扫描整个目录并按指定主题归档 | 分类清单、状态与失败原因 |
-
-### 1. 建库与检索
+**作业二**的六个命令在根目录直接可用。请把示例路径替换为实际的 PDF、图片和待整理副本路径。首次使用时程序按需下载固定版本模型，模型就绪后可离线使用。
 
 ```bash
 python main.py index_papers "data/papers"
 python main.py index_images "data/images"
-python main.py search_paper "Transformer 的核心架构是什么？" -k 3 --html output/papers.html
-python main.py search_paper "How does residual learning help deep networks?" --files-only
-python main.py search_image "一架飞机" --top-k 5 --html output/images.html
-python main.py search_image "海边的日落" --json
-```
-
-重复索引会复用路径、大小、修改时间和模型版本相符的记录。删除或改动文件后，请重新执行对应的索引命令。搜索会跳过丢失或已更改的文件。扫描版 PDF 需要先做 OCR。检索返回最接近的内容，库中没有对应主题时也可能返回弱相关结果。
-
-### 2. 分类预览与实际归档
-
-```bash
+python main.py search_paper "Transformer 的核心架构是什么？" -k 3
+python main.py search_image "一架飞机" --html output/images.html
 python main.py add_paper "data/inbox/new.pdf" --topics "CV,NLP,RL" --dry-run
-python main.py add_paper "data/inbox/new.pdf" --topics "CV,NLP,RL"
 python main.py organize_papers "data/inbox" --topics "CV,NLP,RL,Robotics,Multimodal" --dry-run
-python main.py organize_papers "data/inbox" --topics "CV,NLP,RL,Robotics,Multimodal" --html output/organize.html
-python main.py index_papers "data/inbox"
 ```
 
-去掉 `--dry-run` 后会实际移动文件。单篇默认以所在目录为根，批量以传入目录为根。已在目标目录的文件保持原位，重名自动追加 ` (2)` 等序号。已有索引随移动同步更新。新论文归档后再运行 `index_papers` 即可纳入检索。
+最后两条命令只预览分类。确认目标目录后，去掉 `--dry-run` 即可实际移动文件。使用 `--files-only` 可只返回检索路径。参数与模型配置见[作业二说明](assignment2/README.md)。
 
-可用自定义中英文主题，也可使用 CV、NLP、LLM、RL、Robotics、Multimodal、Generative 等内置主题。每篇只选一个最高分主题，建议先预览跨学科论文。
-
-### 3. 参数与存储
-
-- `--top-k N` 或 `-k N` 控制检索条数，默认 5。`--files-only` 只输出路径，配合 `--json` 可得到字符串数组。
-- 所有子命令均支持 `--json`、`--html 文件.html`、`--device auto|cpu|cuda` 和 `--home 目录`。参数放在子命令后。
-- 默认目录为仓库下的 `.library`。可用环境变量 `LIBRARY_AI_HOME` 指定统一存储目录，`--home` 优先。建库、分类与检索应使用同一目录。
-- 首次使用相关能力时，从 Hugging Face 下载固定版本的模型到 `models/`，并校验权重的 SHA-256。离线运行前可从已联网机器复制该目录。`library.sqlite3` 保存绝对路径，资料换位置后需重新索引。
-- 退出码 0 表示成功，1 表示部分文件处理失败，2 表示参数或运行错误。HTML 结果页嵌入缩略图和文本片段，分享前请自行检查内容。
-
-## 运行演示
-
-下图是实际命令生成的离线 HTML 结果页截图。原始论文来自 arXiv，图片来自 [COCO128](https://github.com/ultralytics/assets/releases/download/v0.0.0/coco128.zip)。
-
-### 文献检索
-
-以中文提问时，[Attention Is All You Need](https://arxiv.org/abs/1706.03762) 排在首位。第 1 页的命中句明确说明 Transformer 使用注意力机制，读者可以直接打开对应 PDF 核对。
-
-![中文问题匹配英文论文，显示页码、文件和原文](docs/papers.png)
-
-本次导入 50 篇论文，共 1,672 页、5,687 个文本片段。在相同的 8 个问题上，按最高段落分排序时首位命中 4 次，加入全文平均分后首位命中 6 次。两种方法都在 7 个问题的前三位找到了目标。残差网络与 PPO 两题从第 2 位升至第 1 位，变分自编码器原论文从第 7 位升至第 5 位，仍未进入前三。
-
-可使用 `python evaluate_papers.py --output paper_metrics.csv` 比较两种排序。脚本预设 8 个中文问题和对应论文的 arXiv 编号。建库时请在 PDF 文件名中保留编号，例如 `11_1706.03762.pdf`，其余编号见 `evaluate_papers.py`。编号仅用于核对排名，检索模型只读取问题及论文内容。这组题也用于调试排序，结果仅用于功能验证。
-
-### 以文搜图
-
-在 128 张图片中查询“一架飞机”，前五张均出现飞机。若要复核整体效果，索引解压后的 `coco128/images/train2017`，保留原始压缩包，再运行以下命令。
-
-```bash
-python evaluate_images.py "coco128.zip" --output metrics.csv
-```
-
-按文件名配对后有 126 张图片具备同名标注。评测从中选择正例至少 5 张的 31 类，每类使用“一张包含〈类别〉的照片”查询。实测首位命中 14/31，前五项命中 63/155，平均 P@5 为 40.6%。飞机、狗、披萨各命中 5/5，手提包和飞盘均为 0/5。这个指标衡量指定类别能否在返回图中找到，不能直接反映复杂场景描述的匹配质量。
-
-![输入一架飞机后返回的五张照片及相似度](docs/images.jpg)
-
-### 单篇与批量归档
-
-单篇 BERT 进入 NLP 目录。批量测试使用六份 PDF 副本，预览后执行归档，再次运行未发生重复移动。CLIP 论文进入了 CV，若按图文联合建模划分则更适合 Multimodal，说明候选主题相近时需要人工复核。
-
-![BERT 单篇分类结果](docs/single.png)
-
-![六篇论文的目标目录和移动结果](docs/organize.png)
-
-## 技术实现
-
-| 环节 | 选型与方法 |
-| --- | --- |
-| PDF 提取 | PyMuPDF 保留物理页码，优先读取元数据标题，缺失时利用首页大字号文本。按页生成有重叠的文本片段。 |
-| 文献检索 | [multilingual-e5-small](https://huggingface.co/intfloat/multilingual-e5-small) 将查询和文本编码为 384 维单位向量。以余弦分为基础，加入英文术语匹配、首页加分和数字密集段落降权。论文排序分为 60% 最高段落分与 40% 全文平均段落分之和，支持句取自最高分段落所在页。 |
-| 主题分类 | 取前两页的标题和摘要，与候选主题描述匹配。综合分为 0.93 × 语义余弦值 + 0.07 × 主题词覆盖分。 |
-| 图文检索 | [CLIP ViT-B/32 视觉编码器](https://huggingface.co/openai/clip-vit-base-patch32) 与[多语言文本编码器](https://huggingface.co/sentence-transformers/clip-ViT-B-32-multilingual-v1) 输出对齐的 512 维单位向量，按点积排序。 |
-| 持久化 | SQLite 存文件信息、片段及 float32 向量。NumPy 分批计算精确相似度，无需启动服务。 |
-
-`library_ai/encoders.py` 封装模型，`documents.py` 负责文件读取，`storage.py` 管理索引，`retrieval.py` 实现检索，`organize.py` 完成归档，`preview.py` 输出离线页面。替换模型时实现 `text`、`image_query` 和 `images` 三个接口，分别返回按行归一化的 NumPy 矩阵，并更新 `storage.VERSIONS` 后重建相应索引。
+公开版保留实验报告中的示例图和运行截图，完整数据集、模型权重、个人信息和本机索引均未打包。
